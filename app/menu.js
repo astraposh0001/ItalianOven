@@ -86,10 +86,10 @@ export default function MenuPage() {
 				</div>
 				<div className="mt-10 text-center">
 					<a
-						href="tel:53544543534"
+						href="tel:9417718838"
 						className="inline-block bg-yellow-500 text-white font-bold px-8 py-3 rounded-full text-xl shadow hover:bg-yellow-400 transition"
 					>
-						Call to Order: 53544543534
+						Call to Order: 9417718838
 					</a>
 				</div>
 			</div>
