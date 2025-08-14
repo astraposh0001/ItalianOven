@@ -137,29 +137,27 @@ export default function Home() {
 						</div>
 					))}
 				</div>
-			</div>
+			</div> */}
+			<img
+				src="/menu.jpeg"
+				alt="Menu"
+				className="object-cover"
+			/>
 			<div className="mt-10 text-center">
 				<a
 					href="tel:9417718838"
-					className="inline-block bg-yellow-500 text-white font-bold px-8 py-3 rounded-full text-xl shadow hover:bg-yellow-400 transition"
+					className="inline-block bg-yellow-500 text-white font-bold px-8 py-3 rounded-full text-xl shadow hover:bg-yellow-400 transition mb-4"
 				>
 					Call to Order: 9417718838
 				</a>
-			</div> */}
-			<img
-											src="/menu.jpeg"
-											alt="Menu"
-											className="object-cover"
-											
-										/>
-										<div className="mt-10 text-center">
+				<br />
 				<a
-					href="tel:9417718838"
-					className="inline-block bg-yellow-500 text-white font-bold px-8 py-3 rounded-full text-xl shadow hover:bg-yellow-400 transition"
+					href="/spin"
+					className="inline-block bg-pink-500 text-white font-bold px-8 py-3 rounded-full text-xl shadow hover:bg-pink-400 transition mt-4"
 				>
-					Call to Order: 9417718838
+					Play to Win Free Pizza
 				</a>
-			</div> 
+			</div>
 		</main>
 	);
 }
